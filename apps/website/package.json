@@ -31,28 +31,28 @@
     "verify:fonts": "node scripts/subset-font.mjs --check"
   },
   "dependencies": {
-    "@heroui/react": "3.2.8",
-    "@heroui/styles": "3.2.8",
-    "fumadocs-core": "16.19.7",
+    "@heroui/react": "3.2.9",
+    "@heroui/styles": "3.2.9",
+    "fumadocs-core": "16.20.5",
     "fumadocs-mdx": "15.6.4",
-    "fumadocs-ui": "16.19.7",
-    "lucide-react": "1.79.0",
+    "fumadocs-ui": "16.20.5",
+    "lucide-react": "1.91.0",
     "motion": "14.14.0",
-    "next": "16.4.6",
+    "next": "16.5.1",
     "next-themes": "0.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-okr-tree": "workspace:*",
-    "theme-switch-animation": "0.7.0"
+    "theme-switch-animation": "0.7.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "4.3.5",
     "@types/mdx": "2.0.14",
     "@types/node": "24.7.2",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "prettier": "3.10.1",
-    "subset-font": "2.9.0",
+    "prettier": "3.10.2",
+    "subset-font": "2.10.0",
     "tailwindcss": "4.3.5",
     "typescript": "5.9.3"
   }
